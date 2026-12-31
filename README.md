@@ -7,7 +7,7 @@ MKK is being developed as two separate Minecraft implementations:
 ## Java Edition
 
 The current Java prototype includes:
-- MKK Phone item and launcher (press **P**).
+- MKK Phone item that opens the launcher when used, plus the **P** key shortcut.
 - Meowis laptop item and a role-selection demo screen.
 - MKK Builder item, which opens a selectable in-game building catalogue.
 - Four operator SIM items: MiauViq, KviQvik, Telekatt and Marsvinstelia.
