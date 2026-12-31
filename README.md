@@ -43,23 +43,32 @@ The phone's Chat, Calls, Video, Mitt MKK and Store buttons are not connected to 
 
 ## Bedrock Edition
 
-The Bedrock packs now include:
+The Bedrock packs include:
 - MKK Phone, Meowis laptop and four operator SIM item definitions.
 - Swedish and English item names.
-- A first building catalogue with 14 structure functions.
-- A road catalogue with city street, motorway, country road, pedestrian crossing, roundabout, traffic lights, streetlights, signs and post boxes.
-- A minecart-based rail line and station prototype.
-- Four Bedrock vehicle spawn functions for car, police car, post vehicle and delivery van; these currently spawn ordinary minecarts and need rails.
+- Building functions for the original 14 structure types.
+- Road catalogue and minecart-based rail line/station prototypes.
+- Four vehicle spawn functions; these currently spawn ordinary minecarts and need rails.
+- New structure prototypes: car repair garage, EV charging area, supermarket checkout counters, ferry terminal and a docked passenger ferry.
 
 ### Bedrock commands
 
 Activate both MKK packs and enable cheats, then run:
-- `/function mkk/catalogue` for buildings.
+- `/function mkk/catalogue` for the building list.
 - `/function mkk/roads/catalogue` for roads.
+- `/function mkk/build/verkstad` for a repair-garage building.
+- `/function mkk/build/laddstation` for EV charging posts.
+- `/function mkk/build/kassor` for four checkout-counter props.
+- `/function mkk/build/farjeterminal` for a ferry terminal.
+- `/function mkk/build/farja` for a docked ferry model.
+- `/function mkk/build/mack` for the existing fuel-station building.
+- `/function mkk/build/matbutik` for the existing supermarket building.
 
-Example: `/function mkk/build/polisstation`, `/function mkk/roads/motorway` or `/function mkk/rail/track`. Use `/function mkk/rail/catalogue` for rail commands. The first rail system uses vanilla minecarts and powered rails; a custom locomotive and carriages are not implemented yet. Bedrock vehicle functions also spawn vanilla minecarts, not free-driving custom cars.
+Example: `/function mkk/build/polisstation`, `/function mkk/roads/motorway` or `/function mkk/rail/track`. Use `/function mkk/rail/catalogue` for rail commands. These functions create block-built structures at the command execution location and can replace blocks in the target area. Use an open, flat area.
 
-These functions build at the command execution location and can replace blocks in the target area. The Bedrock items currently use temporary built-in Minecraft icons. The Bedrock version is an early add-on foundation, not a finished PS4 release. PlayStation 4 has platform-specific restrictions on importing and enabling custom add-ons; the pack must be tested on the actual console before PS4 compatibility can be claimed.
+**Important:** these new Bedrock additions are visual structure prototypes. Fuel dispensing, EV charging/battery state, vehicle repair, checkout purchases, self-checkout scanning, membership scanning, card payments, ferry boarding, schedules and sailing are not functional yet. The ferry is a static block model, not a drivable vessel. No real card or bank details are used.
+
+The Bedrock items currently use temporary built-in Minecraft icons. The Bedrock version is an early add-on foundation, not a finished PS4 release. PlayStation 4 has platform-specific restrictions on importing and enabling custom add-ons; the pack must be tested on the actual console before PS4 compatibility can be claimed.
 
 ## Planned gameplay systems
 
@@ -68,6 +77,9 @@ Still to implement and test:
 - More detailed interiors and individual designs for every building.
 - Roads with signs, junctions, exits, traffic lights, guardrails and bus stops.
 - Free-steering drivable cars, police cars, post vehicles and delivery vehicles with custom models, lights and road handling.
+- Working fuel pumps, fuel levels, EV charging, battery levels and vehicle repair/service.
+- Functional supermarket checkout, self-checkout, product scanning, membership cards and an in-game card terminal/payment system.
+- Functional ferries with boarding, doors, passenger decks, routes and timetables. Ships should be fictional MKK vessels inspired by Baltic Sea ferries; no official Stena Line branding or assets are included.
 - Functional trains, carriages, stations, switches and tracks.
 - MKK phone production, SIM cards, shop inventory and deliveries.
 - Meowis laptop with separate teacher, student and guardian experiences.
@@ -77,7 +89,7 @@ These are planned features until implemented and tested in-game. Java and Bedroc
 
 ## Online services and safety
 
-Online chat, voice/video calls and cross-play need a secure backend. Never embed passwords, BankID codes, card details, API tokens or private keys in a mod or resource pack. No real banking, payments or government services are included.
+Online chat, voice/video calls and cross-play need a secure backend. Never embed passwords, BankID codes, card details, API tokens or private keys in a mod or resource pack. Any in-game checkout/payment simulation must use fictional Minecraft currency only; it must not collect real payment credentials. No real banking, payments or government services are included.
 
 ## Build Java Edition
 
