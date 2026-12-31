@@ -91,3 +91,31 @@ All listed content is intended to exist inside the Minecraft world as playable b
 - A player can board a train, travel between two stations, and get off.
 - A train follows track curves and switches without leaving the rails.
 - Vehicles and trains do not silently delete or overwrite player builds.
+
+## Meowis laptop and Meowis Skola (inside Minecraft)
+
+### Laptop item
+- Add a placeable/usable laptop item or block in the Minecraft world.
+- Interacting with it opens an in-game laptop interface (not an external website).
+- Laptop home screen includes Meowis and Meowis Skola.
+- Laptop can be closed and reopened without losing the player's Minecraft position.
+
+### Meowis Skola role-based views
+- Teacher view: class overview, lesson schedule, assignments, learning materials and attendance tools.
+- Student view: personal timetable, assignments, learning materials, notices and their own feedback/assessment information.
+- Guardian view: linked child's timetable, school notices, attendance information and permitted teacher communications.
+- The interface must show only information allowed for the signed-in role and linked school/class/guardian relationship.
+- Guardian access must be explicitly linked and approved by the school; guardians must not see other students' records.
+- Teachers must only access classes and students assigned to them.
+- Students must only see their own personal school information and content shared with their class.
+- Add sign-out, session timeout and clear account/role indicator.
+- Use fictional sample data for offline/demo mode. Do not collect real student data in the mod's local files.
+- Real school accounts and synchronized data require a secure Meowis backend, school authorization and privacy review; until connected, label the interface as demo/offline.
+
+### Acceptance tests
+- Using the laptop opens the Meowis interface inside Minecraft.
+- Teacher, student and guardian test accounts see different role-appropriate screens.
+- A guardian cannot open another student's information.
+- A student cannot access teacher or guardian functions.
+- Signing out clears the local session.
+- Offline/demo mode works without pretending to connect to a real school system.
