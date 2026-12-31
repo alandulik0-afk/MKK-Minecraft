@@ -1,0 +1,1 @@
+tellraw @s {"rawtext":[{"text":"MKK FORDONSKATALOG: /function mkk/vehicles/car, /function mkk/vehicles/police_car, /function mkk/vehicles/post_car, /function mkk/vehicles/delivery_van. Dessa är minecart-prototyper som kräver räls."}]}
