@@ -111,6 +111,8 @@ Run `/function mkk/economy/setup` once in a new test world to create the MKK cur
 - `/function mkk/ferry/depart` transports tagged passengers 80 blocks east as a test route.
 - `/function mkk/ferry/return` transports newly boarded passengers 80 blocks west.
 - `/function mkk/shop/scan_member` activates the player's MKK membership price.
-- `/function mkk/shop/checkout` is a test checkout: it deducts 10 MKK (8 MKK for members) and gives one bread item as the purchased product.
+- `/function mkk/shop/checkout` runs an ordinary checkout: it deducts 10 MKK (8 MKK for members) and gives one bread item as the purchased product.
+
+- `/function mkk/shop/self_checkout` runs the same purchase flow at a self-checkout station.
 
 These functions are early gameplay tests, not a finished ferry simulation. The ferry hull is still a static structure; the route currently simulates the crossing by moving passengers between test docks. There is not yet a moving ship entity, vehicle-on-deck transport, automatic card reader, product barcode scanner, full shop inventory, or animated toll barrier. The Java Fabric version does not yet include these Bedrock economy interactions. No real money, bank cards or personal payment details are involved.
