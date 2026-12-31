@@ -20,7 +20,7 @@ public class MKKPhoneMod implements ModInitializer {
     public static final Item MKK_PHONE = Registry.register(
         Registries.ITEM,
         Identifier.of(MOD_ID, "mkk_phone"),
-        new Item(new Item.Settings().maxCount(1))
+        new MKKPhoneItem(new Item.Settings())
     );
 
     public static final Item MKK_BUILDER = Registry.register(
