@@ -119,3 +119,10 @@ All listed content is intended to exist inside the Minecraft world as playable b
 - A student cannot access teacher or guardian functions.
 - Signing out clears the local session.
 - Offline/demo mode works without pretending to connect to a real school system.
+
+
+## Implemented Java prototype (2026-12-31)
+- Registered a Meowis laptop item. Using it opens the Meowis Skola interface inside Minecraft.
+- Added an offline role-selection demo for Teacher, Student and Guardian views. It uses explanatory demo text only; it is not connected to real school accounts or student records.
+- The MKK Phone screen displays the current date using the playing computer's local date.
+- These are first prototype features. The full calendar app, real role authentication, school data, laptop model/texture and the remaining world systems are not yet implemented.
