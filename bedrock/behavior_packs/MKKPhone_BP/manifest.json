@@ -2,28 +2,22 @@
   "format_version": 2,
   "header": {
     "name": "MKK Phone Behavior",
-    "description": "Behavior pack foundation for MKK Phone.",
+    "description": "Bedrock behavior pack for the MKK Phone prototype.",
     "uuid": "8d6a8f3c-3a4b-4e51-9a9a-3b0d7e2a1c11",
-    "version": [
-      0,
-      1,
-      0
-    ],
-    "min_engine_version": [
-      1,
-      20,
-      0
-    ]
+    "version": [0, 1, 1],
+    "min_engine_version": [1, 20, 50]
   },
   "modules": [
     {
       "type": "data",
       "uuid": "3a7c8e19-1f24-4d67-8b90-5c2d1e4f6a70",
-      "version": [
-        0,
-        1,
-        0
-      ]
+      "version": [0, 1, 1]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "a1b2c3d4-e5f6-4789-8abc-1234567890ab",
+      "version": [0, 1, 0]
     }
   ]
 }
