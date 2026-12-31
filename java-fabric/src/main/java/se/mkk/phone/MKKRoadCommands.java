@@ -15,16 +15,18 @@ import static net.minecraft.server.command.CommandManager.argument;
 import static net.minecraft.server.command.CommandManager.literal;
 
 public final class MKKRoadCommands {
-    private static final Map<String, String> LABELS = Map.of(
-        "street", "Stadsgata",
-        "motorway", "Motorväg",
-        "countryroad", "Landsväg",
-        "crosswalk", "Övergångsställe",
-        "roundabout", "Cirkulationsplats",
-        "trafficlights", "Trafikljus",
-        "streetlights", "Gatubelysning",
-        "postbox", "Postlåda",
-        "signpost", "Vägskylt"
+    private static final Map<String, String> LABELS = Map.ofEntries(
+        Map.entry("street", "Stadsgata"),
+        Map.entry("motorway", "Motorväg"),
+        Map.entry("countryroad", "Landsväg"),
+        Map.entry("crosswalk", "Övergångsställe"),
+        Map.entry("roundabout", "Cirkulationsplats"),
+        Map.entry("trafficlights", "Trafikljus"),
+        Map.entry("streetlights", "Gatubelysning"),
+        Map.entry("postbox", "Postlåda"),
+        Map.entry("signpost", "Vägskylt"),
+        Map.entry("traintrack", "Tågräls"),
+        Map.entry("trainstation", "Tågplattform")
     );
 
     private MKKRoadCommands() {}
@@ -108,6 +110,25 @@ public final class MKKRoadCommands {
             case "signpost" -> {
                 for (int y = 0; y < 3; y++) set(world, origin.up(y), Blocks.IRON_BLOCK);
                 set(world, origin.up(3), Blocks.OAK_SIGN);
+            }
+            case "traintrack" -> {
+                for (int z = 0; z < 51; z++) {
+                    set(world, origin.add(4, 0, z), Blocks.STONE_BRICKS);
+                    set(world, origin.add(5, 0, z), z % 8 == 0 ? Blocks.REDSTONE_BLOCK : Blocks.STONE_BRICKS);
+                    set(world, origin.add(6, 0, z), Blocks.STONE_BRICKS);
+                    set(world, origin.add(5, 1, z), Blocks.POWERED_RAIL);
+                }
+            }
+            case "trainstation" -> {
+                fill(world, origin, 11, 13, Blocks.STONE_BRICKS);
+                for (int z = 0; z < 13; z++) {
+                    set(world, origin.add(5, 1, z), Blocks.POWERED_RAIL);
+                    set(world, origin.add(5, 0, z), z % 6 == 0 ? Blocks.REDSTONE_BLOCK : Blocks.STONE_BRICKS);
+                    set(world, origin.add(1, 1, z), Blocks.SMOOTH_STONE);
+                    set(world, origin.add(9, 1, z), Blocks.SMOOTH_STONE);
+                }
+                set(world, origin.add(1, 2, 1), Blocks.LANTERN);
+                set(world, origin.add(9, 2, 1), Blocks.LANTERN);
             }
         }
         source.sendFeedback(() -> Text.literal(LABELS.get(type) + " placerad vid " + origin.getX() + ", " + origin.getY() + ", " + origin.getZ() + "."), false);
