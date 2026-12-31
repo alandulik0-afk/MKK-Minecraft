@@ -1,26 +1,44 @@
 # MKK Phone – Minecraft
 
-MKK Phone is a Minecraft mobile-phone project targeting Java Edition and Bedrock Edition.
+MKK Phone is a Minecraft phone project for Java Edition and Bedrock Edition.
 
-## Planned phone apps
-- MKK Chat: direct and group text chat
-- MKK Calls: voice calls
-- MKK Video: opt-in video calls
-- Mitt MKK: a Minecraft-friendly app view
-- MKK Store: an in-world shop for phones and accessories
-- Minecraft: an in-game game/menu experience
+## Java Edition – Fabric 1.21.1
 
-## Editions
-- Java Edition: Fabric mod scaffold for Minecraft 1.21.1 / Java 21.
-- Bedrock Edition: Behavior Pack + Resource Pack scaffold.
+The current Java build includes:
+- A registered MKK Phone item.
+- Press **P** to open the in-game phone launcher.
+- App tiles for MKK Chat, MKK Calls, MKK Video, Mitt MKK and MKK Store.
+- Swedish and English key labels.
+- A GitHub Actions build that creates a downloadable Fabric JAR artifact.
 
-## Important
-This repository is a starter source project, not a finished or tested release. Cross-player chat, voice/video calls, cross-play, and account integration need a secure server service. Video calls require explicit camera/microphone permissions and controls. The Minecraft app tile is an in-game interface; it cannot launch a second full Minecraft client inside the current game.
+The launcher is an initial UI slice. The app tiles explain which service is needed; they do not pretend that online chat, calls, video or payments are already connected.
 
-Mitt MKK must use a secure backend/API. Never store passwords, BankID codes, card details, or payment secrets in the mod. Real payments require an authorized payment provider; no payment processing is implemented here.
+## Bedrock Edition
 
-## Java build
-Use JDK 21 and Gradle. From java-fabric/, run gradle build after importing the project in an IDE or generating a Gradle wrapper. The first scaffold does not include the wrapper or a built mod JAR.
+The repository includes behavior-pack and resource-pack foundations. The Bedrock implementation is not yet a complete playable phone; it still needs its item definition, textures, UI and scripts.
 
-## Bedrock
-Import both packs from bedrock/ into a development world and validate against the installed Bedrock version.
+## Planned connected features
+
+- Player-to-player direct and group chat.
+- Voice calls and opt-in video calls.
+- Contacts, notifications and presence.
+- A Minecraft mobile shop for phone models and accessories.
+- A safe Mitt MKK connection.
+
+Online chat, voice/video calls and Java/Bedrock cross-play require a separate secure backend. Video calls need explicit camera and microphone permission, clear call controls, and block/report functionality.
+
+Mitt MKK must connect through a secure API. Never put passwords, BankID codes, card details, private keys or payment secrets in a mod or resource pack. Real payments require an authorized payment provider and a certified payment flow. No real payment processing is included.
+
+## Build Java Edition
+
+Use JDK 21. Open the `java-fabric` folder in an IDE with Gradle support, or run:
+
+```bash
+gradle build
+```
+
+The GitHub Actions workflow also builds the Fabric JAR on pushes and pull requests. A successful build artifact will appear under the workflow run's **Artifacts** section.
+
+## Status
+
+This is active starter development, not a finished release. Test the generated mod against Minecraft 1.21.1 and the matching Fabric Loader/API before using it in a main world.
