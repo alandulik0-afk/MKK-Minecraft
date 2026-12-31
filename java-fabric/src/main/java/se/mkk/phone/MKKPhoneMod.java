@@ -50,6 +50,7 @@ public class MKKPhoneMod implements ModInitializer {
             entries.add(SIM_MARSVINSTELIA);
         });
         MKKBuildCommands.register();
+        MKKRoadCommands.register();
         System.out.println("[MKK] Phone, laptop, SIM cards and building catalogue registered.");
     }
 }
