@@ -9,6 +9,8 @@ MKK is being developed as two separate Minecraft implementations:
 The current Java prototype includes:
 - MKK Phone item and launcher (press **P**).
 - Meowis laptop item and a role-selection demo screen.
+- MKK Builder item, which opens a selectable in-game building catalogue.
+- Four operator SIM items: MiauViq, KviQvik, Telekatt and Marsvinstelia.
 - A server-side building command catalogue with 14 structure templates.
 
 ### Java building catalogue
@@ -30,14 +32,14 @@ Enable cheats / use an operator account, then run:
 - `/mkkbuild paketterminal`
 - `/mkkbuild tagstation`
 
-The first templates are simple block-built prototypes. They generate a structure at the command user's position and can replace terrain in that footprint, so use an open, flat area.
+The first templates are simple block-built prototypes. They generate a structure at the command user's position and can replace terrain in that footprint, so use an open, flat area. In creative inventory, select **MKK-byggkatalog** and right-click to open the graphical catalogue.
 
 The phone's Chat, Calls, Video, Mitt MKK and Store buttons are not connected to live services yet. The Meowis role screen is an offline UI prototype, not a real school system.
 
 ## Bedrock Edition
 
 The Bedrock packs now include:
-- MKK Phone and Meowis laptop item definitions.
+- MKK Phone, Meowis laptop and four operator SIM item definitions.
 - Swedish and English item names.
 - A first building catalogue with 14 structure functions.
 - A road catalogue with city street, motorway, country road, pedestrian crossing and roundabout prototypes.
