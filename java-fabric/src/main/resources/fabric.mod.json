@@ -3,16 +3,13 @@
   "id": "mkk_phone",
   "version": "${version}",
   "name": "MKK Phone",
-  "description": "A Minecraft phone interface foundation.",
-  "authors": [
-    "MKK"
-  ],
+  "description": "An in-game phone launcher for Minecraft Java Edition.",
+  "authors": ["MKK"],
   "license": "All-Rights-Reserved",
   "environment": "*",
   "entrypoints": {
-    "main": [
-      "se.mkk.phone.MKKPhoneMod"
-    ]
+    "main": ["se.mkk.phone.MKKPhoneMod"],
+    "client": ["se.mkk.phone.MKKPhoneClient"]
   },
   "depends": {
     "fabricloader": ">=0.16.0",
