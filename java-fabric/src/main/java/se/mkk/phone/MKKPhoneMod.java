@@ -54,7 +54,11 @@ public class MKKPhoneMod implements ModInitializer {
             entries.add(MKK_PHONE);
             entries.add(MKK_LAPTOP);
             entries.add(MKK_BUILDER);
-            entries.add(MKK_CAR);\n            entries.add(MKK_POLICE_CAR);\n            entries.add(MKK_POST_CAR);\n            entries.add(MKK_DELIVERY_VAN);\n            entries.add(SIM_MIAUVIQ);
+            entries.add(MKK_CAR);
+            entries.add(MKK_POLICE_CAR);
+            entries.add(MKK_POST_CAR);
+            entries.add(MKK_DELIVERY_VAN);
+            entries.add(SIM_MIAUVIQ);
             entries.add(SIM_KVIQVIK);
             entries.add(SIM_TELEKATT);
             entries.add(SIM_MARSVINSTELIA);
