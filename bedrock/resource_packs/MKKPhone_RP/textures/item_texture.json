@@ -2,8 +2,7 @@
   "resource_pack_name": "MKK Phone Resources",
   "texture_name": "atlas.items",
   "texture_data": {
-    "mkk_phone": {
-      "textures": "textures/items/compass"
-    }
+    "mkk_phone": { "textures": "textures/items/compass" },
+    "meowis_laptop": { "textures": "textures/items/book_enchanted" }
   }
 }
