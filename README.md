@@ -98,3 +98,19 @@ Use JDK 21 and Gradle from the `java-fabric` directory. GitHub Actions is config
 ## Project status
 
 Active prototype development. Features are only marked complete after they have been built and tested in the relevant Minecraft edition.
+
+
+## New Bedrock gameplay prototypes: tolls, ferry tickets and checkout
+
+Run `/function mkk/economy/setup` once in a new test world to create the MKK currency objectives and give players a starting balance of 100 MKK. These are fictional in-game credits only.
+
+- `/function mkk/toll/build` builds an A1-inspired toll plaza.
+- `/function mkk/toll/pay` charges 25 MKK and removes the nearby barrier blocks when the player has enough balance.
+- `/function mkk/ferry/ticket` charges 40 MKK for a ferry ticket.
+- `/function mkk/ferry/board` marks a ticket-holding player as aboard.
+- `/function mkk/ferry/depart` transports tagged passengers 80 blocks east as a test route.
+- `/function mkk/ferry/return` transports newly boarded passengers 80 blocks west.
+- `/function mkk/shop/scan_member` activates the player's MKK membership price.
+- `/function mkk/shop/checkout` is a test checkout: it deducts 10 MKK (8 MKK for members) and gives one bread item as the purchased product.
+
+These functions are early gameplay tests, not a finished ferry simulation. The ferry hull is still a static structure; the route currently simulates the crossing by moving passengers between test docks. There is not yet a moving ship entity, vehicle-on-deck transport, automatic card reader, product barcode scanner, full shop inventory, or animated toll barrier. The Java Fabric version does not yet include these Bedrock economy interactions. No real money, bank cards or personal payment details are involved.
