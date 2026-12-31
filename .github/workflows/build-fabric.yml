@@ -3,8 +3,14 @@ name: Build MKK Phone Fabric Mod
 on:
   push:
     branches: [ main ]
+    paths:
+      - 'java-fabric/**'
+      - '.github/workflows/build-fabric.yml'
   pull_request:
     branches: [ main ]
+    paths:
+      - 'java-fabric/**'
+      - '.github/workflows/build-fabric.yml'
   workflow_dispatch:
 
 jobs:
