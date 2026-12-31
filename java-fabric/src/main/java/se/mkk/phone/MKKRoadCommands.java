@@ -113,9 +113,9 @@ public final class MKKRoadCommands {
         source.sendFeedback(() -> Text.literal(LABELS.get(type) + " placerad vid " + origin.getX() + ", " + origin.getY() + ", " + origin.getZ() + "."), false);
     }
 
-    private static void fill(ServerWorld world, BlockPos origin, int width, int length, net.minecraft.block.BlockState state) {
+    private static void fill(ServerWorld world, BlockPos origin, int width, int length, Block block) {
         for (int x = 0; x < width; x++) {
-            for (int z = 0; z < length; z++) set(world, origin.add(x, 0, z), state.getBlock());
+            for (int z = 0; z < length; z++) set(world, origin.add(x, 0, z), block);
         }
     }
 
