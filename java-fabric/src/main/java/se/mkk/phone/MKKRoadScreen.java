@@ -15,7 +15,9 @@ public class MKKRoadScreen extends Screen {
         {"trafficlights", "Trafikljus"},
         {"streetlights", "Gatubelysning"},
         {"postbox", "Postlåda"},
-        {"signpost", "Vägskylt"}
+        {"signpost", "Vägskylt"},
+        {"traintrack", "Tågräls"},
+        {"trainstation", "Tågplattform"}
     };
 
     public MKKRoadScreen() {
