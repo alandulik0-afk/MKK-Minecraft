@@ -17,10 +17,16 @@ public class MKKPhoneMod implements ModInitializer {
         new MKKLaptopItem(new Item.Settings())
     );
 
-    public static final Item MKK_BUILDER = Registry.register(\n        Registries.ITEM,\n        Identifier.of(MOD_ID, "mkk_builder"),\n        new MKKBuilderItem(new Item.Settings())\n    );\n\n    public static final Item MKK_PHONE = Registry.register(
+    public static final Item MKK_PHONE = Registry.register(
         Registries.ITEM,
         Identifier.of(MOD_ID, "mkk_phone"),
         new Item(new Item.Settings().maxCount(1))
+    );
+
+    public static final Item MKK_BUILDER = Registry.register(
+        Registries.ITEM,
+        Identifier.of(MOD_ID, "mkk_builder"),
+        new MKKBuilderItem(new Item.Settings())
     );
 
     public static final Item SIM_MIAUVIQ = registerSimple("sim_miauviq");
@@ -36,13 +42,14 @@ public class MKKPhoneMod implements ModInitializer {
     public void onInitialize() {
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(entries -> {
             entries.add(MKK_PHONE);
-            entries.add(MKK_LAPTOP);\n            entries.add(MKK_BUILDER);
+            entries.add(MKK_LAPTOP);
+            entries.add(MKK_BUILDER);
             entries.add(SIM_MIAUVIQ);
             entries.add(SIM_KVIQVIK);
             entries.add(SIM_TELEKATT);
             entries.add(SIM_MARSVINSTELIA);
         });
         MKKBuildCommands.register();
-        System.out.println("[MKK] Phone, laptop and building catalogue commands registered.");
+        System.out.println("[MKK] Phone, laptop, SIM cards and building catalogue registered.");
     }
 }
