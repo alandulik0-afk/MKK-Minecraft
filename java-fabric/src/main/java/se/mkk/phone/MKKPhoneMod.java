@@ -29,6 +29,16 @@ public class MKKPhoneMod implements ModInitializer {
         new MKKBuilderItem(new Item.Settings())
     );
 
+    public static final Item MKK_CAR = registerVehicle("mkk_car", "MKK Personbil");
+    public static final Item MKK_POLICE_CAR = registerVehicle("mkk_police_car", "MKK Polisbil");
+    public static final Item MKK_POST_CAR = registerVehicle("mkk_post_car", "MKK Postbil");
+    public static final Item MKK_DELIVERY_VAN = registerVehicle("mkk_delivery_van", "MKK Leveransbil");
+
+    private static Item registerVehicle(String id, String displayName) {
+        return Registry.register(Registries.ITEM, Identifier.of(MOD_ID, id),
+            new MKKVehicleItem(new Item.Settings(), displayName));
+    }
+
     public static final Item SIM_MIAUVIQ = registerSimple("sim_miauviq");
     public static final Item SIM_KVIQVIK = registerSimple("sim_kviqvik");
     public static final Item SIM_TELEKATT = registerSimple("sim_telekatt");
@@ -44,13 +54,13 @@ public class MKKPhoneMod implements ModInitializer {
             entries.add(MKK_PHONE);
             entries.add(MKK_LAPTOP);
             entries.add(MKK_BUILDER);
-            entries.add(SIM_MIAUVIQ);
+            entries.add(MKK_CAR);\n            entries.add(MKK_POLICE_CAR);\n            entries.add(MKK_POST_CAR);\n            entries.add(MKK_DELIVERY_VAN);\n            entries.add(SIM_MIAUVIQ);
             entries.add(SIM_KVIQVIK);
             entries.add(SIM_TELEKATT);
             entries.add(SIM_MARSVINSTELIA);
         });
         MKKBuildCommands.register();
         MKKRoadCommands.register();
-        System.out.println("[MKK] Phone, laptop, SIM cards and building catalogue registered.");
+        System.out.println("[MKK] Phone, laptop, SIM cards, vehicle prototypes and building catalogue registered.");
     }
 }
