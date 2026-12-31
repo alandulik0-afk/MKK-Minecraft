@@ -3,7 +3,7 @@
   "texture_name": "atlas.items",
   "texture_data": {
     "mkk_phone": {
-      "textures": "textures/items/mkk_phone"
+      "textures": "textures/items/compass"
     }
   }
 }
