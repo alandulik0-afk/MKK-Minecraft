@@ -65,3 +65,29 @@ All listed content is intended to exist inside the Minecraft world as playable b
 - Do not silently replace terrain or player-built structures.
 - Online chat/video and account features need secure backend services and privacy controls.
 - This document describes planned features; it does not claim that they are already implemented.
+
+## Functional rail and road transport (required gameplay, not decoration)
+
+### Driveable vehicles
+- Vehicles must be actual controllable entities that players can enter and drive.
+- Implement steering, acceleration, braking, reverse, collision handling and dismounting.
+- Passenger cars, police cars, postal vans/trucks and MKK delivery vans.
+- Police vehicle lights and siren are in-game effects.
+- Vehicles should use the road network where possible; road blocks are not required for basic vehicle movement.
+- Multiplayer synchronization: passengers, vehicle position and controls must stay consistent for nearby players.
+
+### Working trains
+- Enterable locomotive and passenger/freight car entities.
+- Placeable rail tracks, curves, switches/points, stations and platforms.
+- Players can board, ride as passengers and leave at stations.
+- A driver can control speed, braking and direction; train cars remain coupled while moving.
+- Station stops, doors and passenger boarding/alighting.
+- Multiplayer synchronization and collision/track validation.
+- Trains must physically travel along the rail network; a decorative train model does not satisfy this requirement.
+
+### Acceptance tests
+- A player can enter, drive, steer, brake and exit each vehicle type.
+- Another player sees the same vehicle movement in multiplayer.
+- A player can board a train, travel between two stations, and get off.
+- A train follows track curves and switches without leaving the rails.
+- Vehicles and trains do not silently delete or overwrite player builds.
