@@ -46,7 +46,11 @@ public class MKKBuildScreen extends Screen {
                 .build());
         }
 
-        addDrawableChild(ButtonWidget.builder(Text.literal("Vägkatalog"), button -> {\n            if (client != null) client.setScreen(new MKKRoadScreen());\n        }).dimensions((this.width - 120) / 2, this.height - 54, 120, 20).build());\n\n        addDrawableChild(ButtonWidget.builder(Text.literal("Stäng"), button -> close())
+        addDrawableChild(ButtonWidget.builder(Text.literal("Vägkatalog"), button -> {
+            if (client != null) client.setScreen(new MKKRoadScreen());
+        }).dimensions((this.width - 120) / 2, this.height - 54, 120, 20).build());
+
+        addDrawableChild(ButtonWidget.builder(Text.literal("Stäng"), button -> close())
             .dimensions((this.width - 100) / 2, this.height - 30, 100, 20)
             .build());
     }
