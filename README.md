@@ -32,7 +32,7 @@ Enable cheats / use an operator account, then run:
 - `/mkkbuild paketterminal`
 - `/mkkbuild tagstation`
 
-The first templates are simple block-built prototypes. They generate a structure at the command user's position and can replace terrain in that footprint, so use an open, flat area. In creative inventory, select **MKK-byggkatalog** and right-click to open the graphical catalogue.
+The road catalogue is available through the same item, or directly with `/mkkroad list` and `/mkkroad street`, `/mkkroad motorway`, `/mkkroad countryroad`, `/mkkroad crosswalk`, `/mkkroad roundabout`, `/mkkroad trafficlights`, `/mkkroad streetlights`, `/mkkroad postbox` and `/mkkroad signpost`. These are block-built prototypes; the traffic lights do not cycle automatically yet.\n\nThe first templates are simple block-built prototypes. They generate a structure at the command user's position and can replace terrain in that footprint, so use an open, flat area. In creative inventory, select **MKK-byggkatalog** and right-click to open the graphical catalogue. The catalogue also has a button to switch to the road catalogue.
 
 The phone's Chat, Calls, Video, Mitt MKK and Store buttons are not connected to live services yet. The Meowis role screen is an offline UI prototype, not a real school system.
 
