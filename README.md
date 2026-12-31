@@ -45,6 +45,7 @@ The Bedrock packs now include:
 - A first building catalogue with 14 structure functions.
 - A road catalogue with city street, motorway, country road, pedestrian crossing, roundabout, traffic lights, streetlights, signs and post boxes.
 - A minecart-based rail line and station prototype.
+- Four Bedrock vehicle spawn functions for car, police car, post vehicle and delivery van; these currently spawn ordinary minecarts and need rails.
 
 ### Bedrock commands
 
@@ -52,7 +53,7 @@ Activate both MKK packs and enable cheats, then run:
 - `/function mkk/catalogue` for buildings.
 - `/function mkk/roads/catalogue` for roads.
 
-Example: `/function mkk/build/polisstation`, `/function mkk/roads/motorway` or `/function mkk/rail/track`. Use `/function mkk/rail/catalogue` for rail commands. The first rail system uses vanilla minecarts and powered rails; a custom locomotive and carriages are not implemented yet.
+Example: `/function mkk/build/polisstation`, `/function mkk/roads/motorway` or `/function mkk/rail/track`. Use `/function mkk/rail/catalogue` for rail commands. The first rail system uses vanilla minecarts and powered rails; a custom locomotive and carriages are not implemented yet. Bedrock vehicle functions also spawn vanilla minecarts, not free-driving custom cars.
 
 These functions build at the command execution location and can replace blocks in the target area. The Bedrock items currently use temporary built-in Minecraft icons. The Bedrock version is an early add-on foundation, not a finished PS4 release. PlayStation 4 has platform-specific restrictions on importing and enabling custom add-ons; the pack must be tested on the actual console before PS4 compatibility can be claimed.
 
