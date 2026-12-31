@@ -91,8 +91,8 @@ Still to implement and test:
 - More detailed interiors and individual designs for every building.
 - Roads with signs, junctions, exits, traffic lights, guardrails and bus stops.
 - Free-steering drivable cars, police cars, post vehicles and delivery vehicles with custom models, lights and road handling.
-- Working fuel pumps, fuel levels, EV charging, battery levels and vehicle repair/service.
-- Functional supermarket checkout, self-checkout, product scanning, membership cards and an in-game card terminal/payment system.
+- Automatic pump/charger/repair-station interactions, vehicle-linked fuel and battery consumption, and actual vehicle damage/handling; command-based service values and payments are now prototyped.
+- Physical checkout interaction, product/barcode scanning, a full product catalogue and an in-game card-terminal animation; command-based product purchases and membership discounts are now prototyped.
 - Functional ferries with boarding, doors, passenger decks, routes and timetables. Ships should be fictional MKK vessels inspired by Baltic Sea ferries; no official Stena Line branding or assets are included.
 - Functional trains, carriages, stations, switches and tracks.
 - MKK phone production, SIM cards, shop inventory and deliveries.
