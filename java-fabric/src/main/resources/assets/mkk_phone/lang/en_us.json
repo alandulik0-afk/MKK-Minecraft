@@ -7,5 +7,9 @@
   "item.mkk_phone.sim_miauviq": "MiauViq SIM Card",
   "item.mkk_phone.sim_kviqvik": "KviQvik SIM Card",
   "item.mkk_phone.sim_telekatt": "Telekatt SIM Card",
-  "item.mkk_phone.sim_marsvinstelia": "Marsvinstelia SIM Card"
+  "item.mkk_phone.sim_marsvinstelia": "Marsvinstelia SIM Card",
+  "item.mkk_phone.mkk_car": "MKK Car (rail prototype)",
+  "item.mkk_phone.mkk_police_car": "MKK Police Car (rail prototype)",
+  "item.mkk_phone.mkk_post_car": "MKK Post Vehicle (rail prototype)",
+  "item.mkk_phone.mkk_delivery_van": "MKK Delivery Van (rail prototype)"
 }
