@@ -33,9 +33,13 @@ Enable cheats / use an operator account, then run:
 - `/mkkbuild paketterminal`
 - `/mkkbuild tagstation`
 
-The road catalogue is available through the same item, or directly with `/mkkroad list` and `/mkkroad street`, `/mkkroad motorway`, `/mkkroad countryroad`, `/mkkroad crosswalk`, `/mkkroad roundabout`, `/mkkroad trafficlights`, `/mkkroad streetlights`, `/mkkroad postbox` and `/mkkroad signpost`, `/mkkroad traintrack` and `/mkkroad trainstation`. The rail prototype uses Minecraft powered rails and minecarts; it is rideable with vanilla minecarts, but custom locomotives and carriages are not implemented. These are block-built prototypes; the traffic lights do not cycle automatically yet.\n\nThe first templates are simple block-built prototypes. They generate a structure at the command user's position and can replace terrain in that footprint, so use an open, flat area. In creative inventory, select **MKK-byggkatalog** and right-click to open the graphical catalogue. The catalogue also has a button to switch to the road catalogue.
+The road catalogue is available through the same item, or directly with `/mkkroad list` and `/mkkroad street`, `/mkkroad motorway`, `/mkkroad countryroad`, `/mkkroad crosswalk`, `/mkkroad roundabout`, `/mkkroad trafficlights`, `/mkkroad streetlights`, `/mkkroad postbox` and `/mkkroad signpost`, `/mkkroad traintrack` and `/mkkroad trainstation`. The rail prototype uses Minecraft powered rails and minecarts; it is rideable with vanilla minecarts, but custom locomotives and carriages are not implemented. These are block-built prototypes; the traffic lights do not cycle automatically yet.
 
-In the Java creative Tools tab, the four vehicle items can be used to spawn a named rideable minecart. Build a track first with `/mkkroad traintrack` or `/mkkroad trainstation`; these are rail-based prototypes, not cars that can drive freely on asphalt.\n\nThe phone's Chat, Calls, Video, Mitt MKK and Store buttons are not connected to live services yet. The Meowis role screen is an offline UI prototype, not a real school system.
+The first templates are simple block-built prototypes. They generate a structure at the command user's position and can replace terrain in that footprint, so use an open, flat area. In creative inventory, select **MKK-byggkatalog** and right-click to open the graphical catalogue. The catalogue also has a button to switch to the road catalogue.
+
+In the Java creative Tools tab, the four vehicle items can be used to spawn a named rideable minecart. Build a track first with `/mkkroad traintrack` or `/mkkroad trainstation`; these are rail-based prototypes, not cars that can drive freely on asphalt.
+
+The phone's Chat, Calls, Video, Mitt MKK and Store buttons are not connected to live services yet. The Meowis role screen is an offline UI prototype, not a real school system.
 
 ## Bedrock Edition
 
