@@ -9,24 +9,60 @@ MKK is being developed as two separate Minecraft implementations:
 The current Java prototype includes:
 - MKK Phone item and launcher (press **P**).
 - Meowis laptop item and a role-selection demo screen.
-- Swedish and English item names.
+- A server-side building command catalogue with 14 structure templates.
+
+### Java building catalogue
+
+Enable cheats / use an operator account, then run:
+- `/mkkbuild list`
+- `/mkkbuild polisstation`
+- `/mkkbuild vardcentral`
+- `/mkkbuild skola`
+- `/mkkbuild mobilbutik`
+- `/mkkbuild postkontor`
+- `/mkkbuild brandstation`
+- `/mkkbuild hus`
+- `/mkkbuild lagenhetshus`
+- `/mkkbuild kontor`
+- `/mkkbuild matbutik`
+- `/mkkbuild mack`
+- `/mkkbuild fabrik`
+- `/mkkbuild paketterminal`
+- `/mkkbuild tagstation`
+
+The first templates are simple block-built prototypes. They generate a structure at the command user's position and can replace terrain in that footprint, so use an open, flat area.
 
 The phone's Chat, Calls, Video, Mitt MKK and Store buttons are not connected to live services yet. The Meowis role screen is an offline UI prototype, not a real school system.
 
 ## Bedrock Edition
 
-The Bedrock packs now include the first custom MKK Phone item definition and Swedish/English names. Its icon currently reuses a built-in Minecraft compass texture as a temporary placeholder.
+The Bedrock packs now include:
+- MKK Phone and Meowis laptop item definitions.
+- Swedish and English item names.
+- A first building catalogue with 14 structure functions.
+- A road catalogue with city street, motorway, country road, pedestrian crossing and roundabout prototypes.
 
-This is an early add-on foundation, not a finished PS4 release. PlayStation 4 has platform-specific restrictions on importing and enabling custom add-ons; the pack must be tested on the actual console before PS4 compatibility can be claimed. The Bedrock version still needs the laptop, app UI, building catalogue, structures, vehicles, trains, roads and the rest of the requested systems.
+### Bedrock commands
+
+Activate both MKK packs and enable cheats, then run:
+- `/function mkk/catalogue` for buildings.
+- `/function mkk/roads/catalogue` for roads.
+
+Example: `/function mkk/build/polisstation` or `/function mkk/roads/motorway`.
+
+These functions build at the command execution location and can replace blocks in the target area. The Bedrock items currently use temporary built-in Minecraft icons. The Bedrock version is an early add-on foundation, not a finished PS4 release. PlayStation 4 has platform-specific restrictions on importing and enabling custom add-ons; the pack must be tested on the actual console before PS4 compatibility can be claimed.
 
 ## Planned gameplay systems
 
-- A selectable building catalogue that generates structures at the chosen location.
-- Roads, motorways, markings, signs, junctions and traffic controls.
+Still to implement and test:
+- A graphical, place-and-build catalogue with a preview and rotation.
+- More detailed interiors and individual designs for every building.
+- Roads with signs, junctions, exits, traffic lights, guardrails and bus stops.
 - Drivable cars, police cars, post vehicles and delivery vehicles.
-- Functional trains, carriages, stations and tracks.
-- MKK phone production, SIM cards, shop and deliveries.
-- Meowis laptop and separate teacher, student and guardian views.
+- Functional trains, carriages, stations, switches and tracks.
+- MKK phone production, SIM cards, shop inventory and deliveries.
+- Meowis laptop with separate teacher, student and guardian experiences.
+- Online chat, voice/video calls, contacts and notifications.
 
 These are planned features until implemented and tested in-game. Java and Bedrock require separate code and assets; a Java Fabric JAR cannot run on PS4.
 
