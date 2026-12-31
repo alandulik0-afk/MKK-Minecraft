@@ -1,0 +1,1 @@
+tellraw @s {"rawtext":[{"text":"MKK VÄGKATALOG: /function mkk/roads/street, /function mkk/roads/motorway, /function mkk/roads/country_road, /function mkk/roads/crosswalk, /function mkk/roads/roundabout."}]}
