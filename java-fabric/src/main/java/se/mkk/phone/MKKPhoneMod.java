@@ -23,6 +23,7 @@ public class MKKPhoneMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        System.out.println("[MKK Phone] Registered phone and Meowis laptop items.");
+        MKKBuildCommands.register();
+        System.out.println("[MKK] Phone, laptop and building catalogue commands registered.");
     }
 }
