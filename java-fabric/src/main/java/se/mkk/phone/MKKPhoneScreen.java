@@ -3,7 +3,7 @@ package se.mkk.phone;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.ButtonWidget;
-import net.minecraft.text.Text;
+import net.minecraft.text.Text;\nimport java.time.LocalDate;\nimport java.time.format.DateTimeFormatter;\nimport java.util.Locale;
 
 public class MKKPhoneScreen extends Screen {
     public MKKPhoneScreen() {
@@ -47,7 +47,7 @@ public class MKKPhoneScreen extends Screen {
         int panelLeft = (this.width - panelWidth) / 2;
         context.fill(panelLeft, 18, panelLeft + panelWidth, this.height - 14, 0xEE0B1C35);
         context.drawCenteredTextWithShadow(textRenderer, Text.literal("MKK PHONE"), this.width / 2, 34, 0xFFFFFF);
-        context.drawCenteredTextWithShadow(textRenderer, Text.literal("Din telefon i Minecraft"), this.width / 2, 53, 0x9CCBFF);
+        context.drawCenteredTextWithShadow(textRenderer, Text.literal("Din telefon i Minecraft"), this.width / 2, 53, 0x9CCBFF);\n        String date = LocalDate.now().format(DateTimeFormatter.ofPattern("EEEE d MMMM yyyy", Locale.forLanguageTag("sv-SE")));\n        context.drawCenteredTextWithShadow(textRenderer, Text.literal(date), this.width / 2, 69, 0xFFFFFF);
         super.render(context, mouseX, mouseY, delta);
     }
 
