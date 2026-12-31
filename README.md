@@ -1,44 +1,43 @@
-# MKK Phone – Minecraft
+# MKK Minecraft
 
-MKK Phone is a Minecraft phone project for Java Edition and Bedrock Edition.
+MKK is being developed as two separate Minecraft implementations:
+- **Java Edition (Fabric 1.21.1)** for PC.
+- **Bedrock Edition add-on packs** as the separate route for compatible Bedrock platforms.
 
-## Java Edition – Fabric 1.21.1
+## Java Edition
 
-The current Java build includes:
-- A registered MKK Phone item.
-- Press **P** to open the in-game phone launcher.
-- App tiles for MKK Chat, MKK Calls, MKK Video, Mitt MKK and MKK Store.
-- Swedish and English key labels.
-- A GitHub Actions build that creates a downloadable Fabric JAR artifact.
+The current Java prototype includes:
+- MKK Phone item and launcher (press **P**).
+- Meowis laptop item and a role-selection demo screen.
+- Swedish and English item names.
 
-The launcher is an initial UI slice. The app tiles explain which service is needed; they do not pretend that online chat, calls, video or payments are already connected.
+The phone's Chat, Calls, Video, Mitt MKK and Store buttons are not connected to live services yet. The Meowis role screen is an offline UI prototype, not a real school system.
 
 ## Bedrock Edition
 
-The repository includes behavior-pack and resource-pack foundations. The Bedrock implementation is not yet a complete playable phone; it still needs its item definition, textures, UI and scripts.
+The Bedrock packs now include the first custom MKK Phone item definition and Swedish/English names. Its icon currently reuses a built-in Minecraft compass texture as a temporary placeholder.
 
-## Planned connected features
+This is an early add-on foundation, not a finished PS4 release. PlayStation 4 has platform-specific restrictions on importing and enabling custom add-ons; the pack must be tested on the actual console before PS4 compatibility can be claimed. The Bedrock version still needs the laptop, app UI, building catalogue, structures, vehicles, trains, roads and the rest of the requested systems.
 
-- Player-to-player direct and group chat.
-- Voice calls and opt-in video calls.
-- Contacts, notifications and presence.
-- A Minecraft mobile shop for phone models and accessories.
-- A safe Mitt MKK connection.
+## Planned gameplay systems
 
-Online chat, voice/video calls and Java/Bedrock cross-play require a separate secure backend. Video calls need explicit camera and microphone permission, clear call controls, and block/report functionality.
+- A selectable building catalogue that generates structures at the chosen location.
+- Roads, motorways, markings, signs, junctions and traffic controls.
+- Drivable cars, police cars, post vehicles and delivery vehicles.
+- Functional trains, carriages, stations and tracks.
+- MKK phone production, SIM cards, shop and deliveries.
+- Meowis laptop and separate teacher, student and guardian views.
 
-Mitt MKK must connect through a secure API. Never put passwords, BankID codes, card details, private keys or payment secrets in a mod or resource pack. Real payments require an authorized payment provider and a certified payment flow. No real payment processing is included.
+These are planned features until implemented and tested in-game. Java and Bedrock require separate code and assets; a Java Fabric JAR cannot run on PS4.
+
+## Online services and safety
+
+Online chat, voice/video calls and cross-play need a secure backend. Never embed passwords, BankID codes, card details, API tokens or private keys in a mod or resource pack. No real banking, payments or government services are included.
 
 ## Build Java Edition
 
-Use JDK 21. Open the `java-fabric` folder in an IDE with Gradle support, or run:
+Use JDK 21 and Gradle from the `java-fabric` directory. GitHub Actions is configured to build the Fabric JAR. Use a successful workflow run's Artifacts section for the generated build.
 
-```bash
-gradle build
-```
+## Project status
 
-The GitHub Actions workflow also builds the Fabric JAR on pushes and pull requests. A successful build artifact will appear under the workflow run's **Artifacts** section.
-
-## Status
-
-This is active starter development, not a finished release. Test the generated mod against Minecraft 1.21.1 and the matching Fabric Loader/API before using it in a main world.
+Active prototype development. Features are only marked complete after they have been built and tested in the relevant Minecraft edition.
