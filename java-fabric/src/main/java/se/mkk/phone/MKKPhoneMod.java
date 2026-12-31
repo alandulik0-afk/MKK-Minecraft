@@ -9,7 +9,13 @@ import net.minecraft.util.Identifier;
 public class MKKPhoneMod implements ModInitializer {
     public static final String MOD_ID = "mkk_phone";
 
-    public static final Item MKK_LAPTOP = Registry.register(\n        Registries.ITEM,\n        Identifier.of(MOD_ID, "meowis_laptop"),\n        new MKKLaptopItem(new Item.Settings())\n    );\n\n    public static final Item MKK_PHONE = Registry.register(
+    public static final Item MKK_LAPTOP = Registry.register(
+        Registries.ITEM,
+        Identifier.of(MOD_ID, "meowis_laptop"),
+        new MKKLaptopItem(new Item.Settings())
+    );
+
+    public static final Item MKK_PHONE = Registry.register(
         Registries.ITEM,
         Identifier.of(MOD_ID, "mkk_phone"),
         new Item(new Item.Settings().maxCount(1))
@@ -17,6 +23,6 @@ public class MKKPhoneMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        System.out.println("[MKK Phone] Registered phone item.");
+        System.out.println("[MKK Phone] Registered phone and Meowis laptop items.");
     }
 }
