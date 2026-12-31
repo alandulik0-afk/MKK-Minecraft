@@ -23,11 +23,24 @@ public class MKKPhoneMod implements ModInitializer {
         new Item(new Item.Settings().maxCount(1))
     );
 
+    public static final Item SIM_MIAUVIQ = registerSimple("sim_miauviq");
+    public static final Item SIM_KVIQVIK = registerSimple("sim_kviqvik");
+    public static final Item SIM_TELEKATT = registerSimple("sim_telekatt");
+    public static final Item SIM_MARSVINSTELIA = registerSimple("sim_marsvinstelia");
+
+    private static Item registerSimple(String name) {
+        return Registry.register(Registries.ITEM, Identifier.of(MOD_ID, name), new Item(new Item.Settings().maxCount(1)));
+    }
+
     @Override
     public void onInitialize() {
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(entries -> {
             entries.add(MKK_PHONE);
             entries.add(MKK_LAPTOP);\n            entries.add(MKK_BUILDER);
+            entries.add(SIM_MIAUVIQ);
+            entries.add(SIM_KVIQVIK);
+            entries.add(SIM_TELEKATT);
+            entries.add(SIM_MARSVINSTELIA);
         });
         MKKBuildCommands.register();
         System.out.println("[MKK] Phone, laptop and building catalogue commands registered.");
