@@ -66,9 +66,23 @@ Activate both MKK packs and enable cheats, then run:
 
 Example: `/function mkk/build/polisstation`, `/function mkk/roads/motorway` or `/function mkk/rail/track`. Use `/function mkk/rail/catalogue` for rail commands. These functions create block-built structures at the command execution location and can replace blocks in the target area. Use an open, flat area.
 
-**Important:** these new Bedrock additions are visual structure prototypes. Fuel dispensing, EV charging/battery state, vehicle repair, checkout purchases, self-checkout scanning, membership scanning, card payments, ferry boarding, schedules and sailing are not functional yet. The ferry is a static block model, not a drivable vessel. No real card or bank details are used.
+**Current Bedrock gameplay status:** the building templates are structures, and the economy/service commands below are command-driven gameplay prototypes. MKK fuel, battery and condition values are player scoreboard values; they are not yet physically linked to a moving car entity. Refuelling, charging and repair deduct fictional MKK credits and update those values. Supermarket product commands deduct fictional MKK credits and give an item. Membership discounts are supported. Ferry ticket/boarding/route commands simulate a crossing by moving passengers; the ship itself is still a static structure. No real cards, bank details or payment credentials are collected.
 
 The Bedrock items currently use temporary built-in Minecraft icons. The Bedrock version is an early add-on foundation, not a finished PS4 release. PlayStation 4 has platform-specific restrictions on importing and enabling custom add-ons; the pack must be tested on the actual console before PS4 compatibility can be claimed.
+
+### Bedrock vehicle-service and supermarket commands
+
+Run `/function mkk/economy/setup` once in a new test world. It creates MKK balance, fuel, battery and vehicle-condition scoreboards. It gives each player 100 MKK and initializes the vehicle condition value.
+
+- `/function mkk/vehicle/refuel` — spend 20 MKK for +50 fuel (up to 100).
+- `/function mkk/vehicle/charge` — spend 15 MKK for +50 battery (up to 100).
+- `/function mkk/vehicle/repair` — spend 30 MKK to restore vehicle condition to 100.
+- `/function mkk/vehicle/status` — show fuel, battery and condition values.
+- `/function mkk/shop/buy_apple`, `/function mkk/shop/buy_bread`, `/function mkk/shop/buy_milk` — buy one item for 10 MKK, or 8 MKK with membership.
+- `/function mkk/shop/scan_member` — activate the in-game membership discount.
+- `/function mkk/shop/checkout` and `/function mkk/shop/self_checkout` — retain the bread checkout test.
+
+These commands are run by the player at the relevant station/terminal. They are not yet activated automatically by touching a pump, charger or checkout block. Fuel, battery and condition are not yet consumed by driving or damage, because free-driving custom cars are not implemented. The MKK balance is fictional Minecraft currency only.
 
 ## Planned gameplay systems
 
