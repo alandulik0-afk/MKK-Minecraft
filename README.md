@@ -72,8 +72,9 @@ The Bedrock items currently use temporary built-in Minecraft icons. The Bedrock 
 
 ### Bedrock vehicle-service and supermarket commands
 
-Run `/function mkk/economy/setup` once in a new test world. It creates MKK balance, fuel, battery and vehicle-condition scoreboards. It gives each player 100 MKK and initializes the vehicle condition value.
+Run `/function mkk/economy/setup` once in a new test world to create MKK balance and membership. If you already have a world with the economy set up, run `/function mkk/vehicle/setup` once to add fuel, battery and vehicle-condition scoreboards without adding another 100 MKK.
 
+- `/function mkk/vehicle/setup` — one-time setup for vehicle values in an existing world.
 - `/function mkk/vehicle/refuel` — spend 20 MKK for +50 fuel (up to 100).
 - `/function mkk/vehicle/charge` — spend 15 MKK for +50 battery (up to 100).
 - `/function mkk/vehicle/repair` — spend 30 MKK to restore vehicle condition to 100.
