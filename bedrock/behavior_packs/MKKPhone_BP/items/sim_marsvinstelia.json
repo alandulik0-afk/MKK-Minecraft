@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mkk_phone:sim_marsvinstelia",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:icon": "mkk_sim",
+      "minecraft:display_name": { "value": "Marsvinstelia SIM" },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}
