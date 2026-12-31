@@ -11,6 +11,7 @@ The current Java prototype includes:
 - Meowis laptop item and a role-selection demo screen.
 - MKK Builder item, which opens a selectable in-game building catalogue.
 - Four operator SIM items: MiauViq, KviQvik, Telekatt and Marsvinstelia.
+- Four vehicle-spawner items: MKK car, police car, post vehicle and delivery van. The current Java vehicle prototype spawns named rideable vanilla minecarts and therefore requires rails; free-steering road vehicles and custom vehicle models are still pending.
 - A server-side building command catalogue with 14 structure templates.
 
 ### Java building catalogue
@@ -34,7 +35,7 @@ Enable cheats / use an operator account, then run:
 
 The road catalogue is available through the same item, or directly with `/mkkroad list` and `/mkkroad street`, `/mkkroad motorway`, `/mkkroad countryroad`, `/mkkroad crosswalk`, `/mkkroad roundabout`, `/mkkroad trafficlights`, `/mkkroad streetlights`, `/mkkroad postbox` and `/mkkroad signpost`, `/mkkroad traintrack` and `/mkkroad trainstation`. The rail prototype uses Minecraft powered rails and minecarts; it is rideable with vanilla minecarts, but custom locomotives and carriages are not implemented. These are block-built prototypes; the traffic lights do not cycle automatically yet.\n\nThe first templates are simple block-built prototypes. They generate a structure at the command user's position and can replace terrain in that footprint, so use an open, flat area. In creative inventory, select **MKK-byggkatalog** and right-click to open the graphical catalogue. The catalogue also has a button to switch to the road catalogue.
 
-The phone's Chat, Calls, Video, Mitt MKK and Store buttons are not connected to live services yet. The Meowis role screen is an offline UI prototype, not a real school system.
+In the Java creative Tools tab, the four vehicle items can be used to spawn a named rideable minecart. Build a track first with `/mkkroad traintrack` or `/mkkroad trainstation`; these are rail-based prototypes, not cars that can drive freely on asphalt.\n\nThe phone's Chat, Calls, Video, Mitt MKK and Store buttons are not connected to live services yet. The Meowis role screen is an offline UI prototype, not a real school system.
 
 ## Bedrock Edition
 
@@ -61,7 +62,7 @@ Still to implement and test:
 - A graphical, place-and-build catalogue with a preview and rotation.
 - More detailed interiors and individual designs for every building.
 - Roads with signs, junctions, exits, traffic lights, guardrails and bus stops.
-- Drivable cars, police cars, post vehicles and delivery vehicles.
+- Free-steering drivable cars, police cars, post vehicles and delivery vehicles with custom models, lights and road handling.
 - Functional trains, carriages, stations, switches and tracks.
 - MKK phone production, SIM cards, shop inventory and deliveries.
 - Meowis laptop with separate teacher, student and guardian experiences.
