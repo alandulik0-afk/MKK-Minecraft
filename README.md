@@ -42,7 +42,8 @@ The Bedrock packs now include:
 - MKK Phone, Meowis laptop and four operator SIM item definitions.
 - Swedish and English item names.
 - A first building catalogue with 14 structure functions.
-- A road catalogue with city street, motorway, country road, pedestrian crossing and roundabout prototypes.
+- A road catalogue with city street, motorway, country road, pedestrian crossing, roundabout, traffic lights, streetlights, signs and post boxes.
+- A minecart-based rail line and station prototype.
 
 ### Bedrock commands
 
@@ -50,7 +51,7 @@ Activate both MKK packs and enable cheats, then run:
 - `/function mkk/catalogue` for buildings.
 - `/function mkk/roads/catalogue` for roads.
 
-Example: `/function mkk/build/polisstation` or `/function mkk/roads/motorway`.
+Example: `/function mkk/build/polisstation`, `/function mkk/roads/motorway` or `/function mkk/rail/track`. Use `/function mkk/rail/catalogue` for rail commands. The first rail system uses vanilla minecarts and powered rails; a custom locomotive and carriages are not implemented yet.
 
 These functions build at the command execution location and can replace blocks in the target area. The Bedrock items currently use temporary built-in Minecraft icons. The Bedrock version is an early add-on foundation, not a finished PS4 release. PlayStation 4 has platform-specific restrictions on importing and enabling custom add-ons; the pack must be tested on the actual console before PS4 compatibility can be claimed.
 
