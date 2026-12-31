@@ -3,7 +3,10 @@ package se.mkk.phone;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.ButtonWidget;
-import net.minecraft.text.Text;\nimport java.time.LocalDate;\nimport java.time.format.DateTimeFormatter;\nimport java.util.Locale;
+import net.minecraft.text.Text;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
+import java.util.Locale;
 
 public class MKKPhoneScreen extends Screen {
     public MKKPhoneScreen() {
@@ -20,7 +23,7 @@ public class MKKPhoneScreen extends Screen {
         addAppButton("MKK Chat", "Chatt kräver att en MKK-server ansluts.", left, top, buttonWidth);
         addAppButton("MKK Calls", "Röstsamtal kräver en säker samtalstjänst.", left, top + gap, buttonWidth);
         addAppButton("MKK Video", "Videosamtal kräver kamera- och mikrofontillstånd.", left, top + gap * 2, buttonWidth);
-        addAppButton("Mitt MKK", "Öppnar MKK-kortet i spelets telefonvy när tjänsten finns.", left, top + gap * 3, buttonWidth);
+        addAppButton("Mitt MKK", "MKK-kortets tjänster är ännu inte anslutna.", left, top + gap * 3, buttonWidth);
         addAppButton("MKK Store", "Mobilbutikens sortiment byggs vidare.", left, top + gap * 4, buttonWidth);
 
         addDrawableChild(ButtonWidget.builder(Text.literal("Stäng"), button -> close())
@@ -47,7 +50,9 @@ public class MKKPhoneScreen extends Screen {
         int panelLeft = (this.width - panelWidth) / 2;
         context.fill(panelLeft, 18, panelLeft + panelWidth, this.height - 14, 0xEE0B1C35);
         context.drawCenteredTextWithShadow(textRenderer, Text.literal("MKK PHONE"), this.width / 2, 34, 0xFFFFFF);
-        context.drawCenteredTextWithShadow(textRenderer, Text.literal("Din telefon i Minecraft"), this.width / 2, 53, 0x9CCBFF);\n        String date = LocalDate.now().format(DateTimeFormatter.ofPattern("EEEE d MMMM yyyy", Locale.forLanguageTag("sv-SE")));\n        context.drawCenteredTextWithShadow(textRenderer, Text.literal(date), this.width / 2, 69, 0xFFFFFF);
+        context.drawCenteredTextWithShadow(textRenderer, Text.literal("Din telefon i Minecraft"), this.width / 2, 53, 0x9CCBFF);
+        String date = LocalDate.now().format(DateTimeFormatter.ofPattern("EEEE d MMMM yyyy", Locale.forLanguageTag("sv-SE")));
+        context.drawCenteredTextWithShadow(textRenderer, Text.literal(date), this.width / 2, 69, 0xFFFFFF);
         super.render(context, mouseX, mouseY, delta);
     }
 
